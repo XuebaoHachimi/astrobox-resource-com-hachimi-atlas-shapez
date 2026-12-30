@@ -1,0 +1,142 @@
+{
+  "item": {
+    "id": "com.hachimi.atlas.shapez",
+    "restype": "other",
+    "name": "异形工厂",
+    "description": "**在灰色圆矿上放一台开采器，拖出一条会拐弯的传送带，把第一枚圆送进中心。**\n\n**核心亮点**\n\n1. **切割与上色**  \n   接下来，中心会要半个圆、染过色的星角，还有看起来悬在空中的多层图形。切割、旋转、混色、上色、堆叠，每一步都由你布置。产线挤在一起时，挖条地下通道，或把好用的布局复制成蓝图。要是出货太慢，先看看哪一段堵了。\n\n2. **主线与自由模式**  \n   完成 26 关主线后进入自由模式。接上中心的目标信号，让筛选器和逻辑门决定下一批货该走哪条路。\n\n**可选扩展**\n\n想玩一小局，去谜题工坊免费试玩前 6 题。绕过挡板接出发卡弯，再试试让两条产线同时送货。可选 DLC「谜题挑战者」另含 138 道原创题和自制谜题工具。本体的 26 关和自由模式无需购买扩展。\n\n「谜题挑战者」需在 AtlasHub 单独购买。\n\n横屏单指操作，可暂停建造，支持三份本地存档、自动保存、地图标记和深色主题。单机离线游玩，工厂容量随设备可用内存变化。\n\n**适配手环型号与固件版本**\n\n- 小米手环 9（N66）　3.1.17、3.1.32、3.1.35\n- 小米手环 9 Pro（N67）　3.1.175、3.1.187、3.1.190\n- 小米手环 10（O66）　3.1.26、3.1.28、3.1.33\n- 小米手环 10 Pro（P67）　3.101.028、3.101.036、3.101.043\n- 小米手环 11（Q66）　4.100.139、4.100.155、4.100.177、4.100.179、4.100.188\n\n**购买须知**\n\n- 这是《异形工厂》非官方手环版，本体需付费。购买前请核对手环型号、固件版本和手环尾号。点击「安装」不会自动扣款。\n- 每份授权绑定 1 只手环。同一只手环重置或卸载重装后，登录原 AtlasHub 账号即可免费恢复授权。换另一只手环需重新购买。\n- 数字授权发放后，原则上不支持无理由退款。如遇重复扣款、授权未到账或安装失败，可在 AtlasHub「我的」→「关于 AtlasHub」→「反馈与工单」联系售后。\n\n**安装与激活**\n\n1. 在 AstroBox「插件」页搜索并安装 AtlasHub，通过蓝牙连接手环。\n2. 回到本页点「安装」，在插件面板点「打开 AtlasHub」并登录。首次使用请在「手环」页添加设备，按提示安装或更新表盘管理器。\n3. 进入《异形工厂》详情页，核对手环尾号，购买本体后点「安装」。已有授权可直接安装。\n4. 蓝牙传输完成后，在手环上切换到 AtlasHub 表盘，点《异形工厂》图标即可离线游玩。",
+    "preview": [
+      "media/01-pro-home.png",
+      "media/02-pro-bend.png",
+      "media/03-pro-cut.png",
+      "media/04-pro-paint.png",
+      "media/05-pro-assembly.png",
+      "media/06-pro-wires.png",
+      "media/07-pro-layers.png",
+      "media/08-pro-route.png",
+      "media/09-pro-trial.png",
+      "media/10-pro-flow.png",
+      "media/11-pro-six.png",
+      "media/12-pro-final.png",
+      "media/13-narrow-home.png",
+      "media/14-narrow-bend.png",
+      "media/15-narrow-cut.png",
+      "media/16-narrow-paint.png",
+      "media/17-narrow-assembly.png",
+      "media/18-narrow-wires.png",
+      "media/19-narrow-layers.png",
+      "media/20-narrow-route.png",
+      "media/21-narrow-trial.png",
+      "media/22-narrow-flow.png",
+      "media/23-narrow-six.png",
+      "media/24-narrow-final.png",
+      "media/25-disclaimer.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "easejun",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "游戏主页",
+      "url": "https://atlashub.cn/?game=hachimi.shapez",
+      "icon": "globe"
+    },
+    {
+      "title": "AtlasHub用户交流群",
+      "url": "https://qm.qq.com/q/GUtwo7B8se",
+      "icon": "chats-circle"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架《异形工厂》AtlasHub 手环版。在矿点放置开采器，用传送带连接中心，按需求切割、上色、堆叠。基础内容含 26 关和自由模式。"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架《异形工厂》AtlasHub 手环版。在矿点放置开采器，用传送带连接中心，按需求切割、上色、堆叠。基础内容含 26 关和自由模式。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架《异形工厂》AtlasHub 手环版。在矿点放置开采器，用传送带连接中心，按需求切割、上色、堆叠。基础内容含 26 关和自由模式。"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架《异形工厂》AtlasHub 手环版。在矿点放置开采器，用传送带连接中心，按需求切割、上色、堆叠。基础内容含 26 关和自由模式。"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架《异形工厂》AtlasHub 手环版。在矿点放置开采器，用传送带连接中心，按需求切割、上色、堆叠。基础内容含 26 关和自由模式。"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架《异形工厂》AtlasHub 手环版。在矿点放置开采器，用传送带连接中心，按需求切割、上色、堆叠。基础内容含 26 关和自由模式。"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架《异形工厂》AtlasHub 手环版。在矿点放置开采器，用传送带连接中心，按需求切割、上色、堆叠。基础内容含 26 关和自由模式。"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "pluginInstall": {
+      "plugin": "AtlasHub",
+      "data": {
+        "game_id": "hachimi.shapez"
+      }
+    }
+  }
+}
